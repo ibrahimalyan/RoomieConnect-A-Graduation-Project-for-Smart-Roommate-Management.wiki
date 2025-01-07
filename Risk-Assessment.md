@@ -1,0 +1,16 @@
+### Risk Management Table for Roommate Management Application
+
+| **Risk**                          | **Description**                                                                 | **Severity** | **Likelihood** | **Mitigation Strategies**                                                  | **Plan to Reduce Impact**                                           | **Priority** |
+|-----------------------------------|---------------------------------------------------------------------------------|--------------|----------------|----------------------------------------------------------------------------|---------------------------------------------------------------------|--------------|
+| **Development Delays**            | Potential delays in project timelines due to technical challenges or resource gaps. | High         | Medium         | Allocate additional resources, ensure regular progress tracking.            | Set realistic milestones, add buffer time in the project schedule.   | 1            |
+| **Security Breaches**             | Unauthorized access to sensitive user data, such as financial information.        | High         | Low            | Implement robust encryption, multi-factor authentication, and regular audits. | Conduct penetration testing, ensure compliance with security standards. | 1            |
+| **Platform Compatibility Issues** | Inconsistencies in app performance across different mobile platforms (Android/iOS). | Medium       | High           | Use cross-platform frameworks like Flutter, perform extensive testing on both platforms. | Continuous testing and monitoring, quick deployment of fixes.       | 2            |
+| **Performance Under Load**        | Degraded app performance when multiple users access the system simultaneously.    | High         | Medium         | Optimize code, use scalable backend services (e.g., Firebase).              | Implement load balancing, conduct stress tests regularly.            | 1            |
+| **User Dissatisfaction**          | Users may find the app's interface unintuitive, leading to reduced engagement.    | Medium       | Medium         | Conduct user feedback sessions, improve UX design based on feedback.        | Regular updates to improve UI/UX, provide tutorials and help guides. | 2            |
+| **Integration Failures**          | Failures in communication between different system modules (e.g., tasks, chat).   | Medium       | Medium         | Regular integration testing, modular design to isolate issues quickly.      | Implement fallback mechanisms, log errors for quick debugging.       | 2            |
+| **System Downtime**               | Unexpected system outages that affect availability of the app.                    | High         | Low            | Implement redundancy and failover mechanisms, monitor system health.        | Schedule maintenance windows, communicate downtime to users in advance. | 1            |
+
+**Priority Levels:**
+- **1**: High priority – critical risks requiring immediate attention.
+- **2**: Medium priority – important risks that should be monitored closely.
+- **3**: Low priority – less critical risks but should not be ignored.
