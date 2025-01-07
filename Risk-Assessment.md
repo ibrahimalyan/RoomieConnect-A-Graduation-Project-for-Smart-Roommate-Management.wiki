@@ -9,7 +9,3 @@
 | **Integration Failures**          | Failures in communication between different system modules (e.g., tasks, chat).   | Medium       | Medium         | Regular integration testing, modular design to isolate issues quickly.      | Implement fallback mechanisms, log errors for quick debugging.       | 2            |
 | **System Downtime**               | Unexpected system outages that affect availability of the app.                    | High         | Low            | Implement redundancy and failover mechanisms, monitor system health.        | Schedule maintenance windows, communicate downtime to users in advance. | 1            |
 
-**Priority Levels:**
-- **1**: High priority – critical risks requiring immediate attention.
-- **2**: Medium priority – important risks that should be monitored closely.
-- **3**: Low priority – less critical risks but should not be ignored.
